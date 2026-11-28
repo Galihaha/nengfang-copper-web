@@ -34,37 +34,30 @@ export const SHOWCASE = [
   {
     src: "/showcase/p1-copper-clamp.webp",
     alt: "Stamped copper C-shaped flexible connector, silver-plated",
-    label: "冲压铜连接件",
   },
   {
     src: "/showcase/p2-clamp-stack.webp",
     alt: "Stack of stamped copper shunt clamps for switchgear",
-    label: "冲压分流器",
   },
   {
     src: "/showcase/p3-clamp-closeup.webp",
     alt: "Close-up of diffusion-welded copper foil shunts",
-    label: "扩散焊分流器",
   },
   {
     src: "/showcase/p4-busbar-samples.webp",
     alt: "Copper foil busbars and braided flexible links on grey studio background",
-    label: "铜箔软母排 / 编织带",
   },
   {
     src: "/showcase/p5-long-busbar.webp",
     alt: "Long laminated copper busbar with drilled mounting holes",
-    label: "定制硬母排",
   },
   {
     src: "/showcase/p6-braided-straps.webp",
     alt: "Braided copper flexible connections with plated terminals",
-    label: "铜编织软连接",
   },
   {
     src: "/showcase/p7-clamp-pile.webp",
     alt: "Bulk production of stamped copper contact clamps",
-    label: "批量生产件",
   },
 ] as const;
 
