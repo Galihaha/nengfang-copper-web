@@ -27,12 +27,41 @@ export const NAV_LINKS = [
 
 /** 合作客户（真实头部客户，作为信任背书；Logo 待 Ray 提供透明底文件替换） */
 export const CLIENTS = [
-  { name: "Taikai Group", note: "泰开集团" },
-  { name: "Hunan Changgao", note: "长高集团" },
-  { name: "Schneider Baoguang", note: "施耐德（陕西宝光）" },
-  { name: "China Zhenhua (Yuguang)", note: "中国振华（玉光）" },
-  { name: "Chengdu Xuguang", note: "成都旭光" },
-  { name: "Your Logo", note: "待补充" },
+  {
+    name: "Taikai Group",
+    note: "泰开集团",
+    logo: "/clients/taikai-group.png",
+    width: 480,
+    height: 309,
+  },
+  {
+    name: "Hunan Changgao",
+    note: "长高集团",
+    logo: "/clients/hunan-changgao.png",
+    width: 480,
+    height: 446,
+  },
+  {
+    name: "Schneider Baoguang",
+    note: "施耐德（陕西宝光）",
+    logo: "/clients/schneider-baoguang.png",
+    width: 480,
+    height: 197,
+  },
+  {
+    name: "China Zhenhua (Yuguang)",
+    note: "中国振华（振华宇光）",
+    logo: "/clients/china-zhenhua-yuguang.png",
+    width: 480,
+    height: 372,
+  },
+  {
+    name: "Chengdu Xuguang",
+    note: "成都旭光",
+    logo: "/clients/chengdu-xuguang.png",
+    width: 480,
+    height: 352,
+  },
 ] as const;
 
 /** 核心硬参数带 */
