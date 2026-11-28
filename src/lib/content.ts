@@ -25,6 +25,49 @@ export const NAV_LINKS = [
   { label: "Contact", href: "#contact" },
 ] as const;
 
+/**
+ * Hero 区产品实物图自动左滑轮播。
+ * 图片位于 public/showcase/，由 Desktop\出海材料\产品照片 加工而来
+ * （统一裁剪 4:5、去相机时间戳水印、webp 压缩）。
+ */
+export const SHOWCASE = [
+  {
+    src: "/showcase/p1-copper-clamp.webp",
+    alt: "Stamped copper C-shaped flexible connector, silver-plated",
+    label: "冲压铜连接件",
+  },
+  {
+    src: "/showcase/p2-clamp-stack.webp",
+    alt: "Stack of stamped copper shunt clamps for switchgear",
+    label: "冲压分流器",
+  },
+  {
+    src: "/showcase/p3-clamp-closeup.webp",
+    alt: "Close-up of diffusion-welded copper foil shunts",
+    label: "扩散焊分流器",
+  },
+  {
+    src: "/showcase/p4-busbar-samples.webp",
+    alt: "Copper foil busbars and braided flexible links on grey studio background",
+    label: "铜箔软母排 / 编织带",
+  },
+  {
+    src: "/showcase/p5-long-busbar.webp",
+    alt: "Long laminated copper busbar with drilled mounting holes",
+    label: "定制硬母排",
+  },
+  {
+    src: "/showcase/p6-braided-straps.webp",
+    alt: "Braided copper flexible connections with plated terminals",
+    label: "铜编织软连接",
+  },
+  {
+    src: "/showcase/p7-clamp-pile.webp",
+    alt: "Bulk production of stamped copper contact clamps",
+    label: "批量生产件",
+  },
+] as const;
+
 /** 合作客户（真实头部客户，作为信任背书；Logo 待 Ray 提供透明底文件替换） */
 export const CLIENTS = [
   {

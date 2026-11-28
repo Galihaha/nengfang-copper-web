@@ -48,6 +48,7 @@ export function Contact() {
           <div className="flex flex-col gap-3 rounded-2xl border border-border bg-muted/40 p-8">
             <Button
               size="lg"
+              nativeButton={false}
               render={
                 <Link
                   href={`mailto:${SITE.email}?subject=Quote%20request%20-%20${encodeURIComponent(
@@ -62,6 +63,7 @@ export function Contact() {
             <Button
               size="lg"
               variant="outline"
+              nativeButton={false}
               render={
                 <Link href={WA_LINK} target="_blank" rel="noopener noreferrer" />
               }

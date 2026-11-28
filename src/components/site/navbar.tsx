@@ -32,7 +32,7 @@ export function Navbar() {
             <Logo size="sm" />
           </span>
           <span className="hidden md:inline-flex">
-            <Logo size="lg" />
+            <Logo size="lg" priority />
           </span>
         </Link>
 
@@ -53,6 +53,7 @@ export function Navbar() {
           <Button
             size="sm"
             className="hidden sm:inline-flex"
+            nativeButton={false}
             render={<Link href="#contact" />}
           >
             Request a quote

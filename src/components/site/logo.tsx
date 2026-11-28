@@ -13,9 +13,12 @@ import { cn } from "@/lib/utils";
 export function Logo({
   size = "md",
   className,
+  priority = false,
 }: {
   size?: "sm" | "md" | "lg" | "xl" | "xxl" | "hero";
   className?: string;
+  /** 仅首屏可见的那一个 logo 需要预加载，避免重复 preload 警告 */
+  priority?: boolean;
 }) {
   // 裁剪后 1289x1180 ≈ 1.09:1（已去除透明边距）
   const heights = { sm: 28, md: 40, lg: 64, xl: 96, xxl: 144, hero: 220 };
@@ -34,7 +37,7 @@ export function Logo({
           fill
           sizes={`${w}px`}
           className="object-contain"
-          priority
+          priority={priority}
         />
       </span>
     </span>
